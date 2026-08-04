@@ -1,0 +1,37 @@
+# 虚拟环境（不要提交依赖安装目录）
+.venv/
+venv/
+env/
+
+# Python 缓存与编译文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 打包 / 安装产物
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# 环境变量与密钥（含密码、密钥的文件）
+.env
+.env.*
+!.env.example
+
+# 测试与覆盖率
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Flask 实例目录（常放本地配置、上传文件）
+instance/
+
+# IDE / 系统杂项
+.idea/
+.vscode/
+*.swp
+.DS_Store
